@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>🎰 Slot Premium</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <h1>🎰 SLOT PREMIUM 🎰</h1>
+
+    <div class="topo">
+
+        <div class="painel">
+            💰 Saldo: R$
+            <span id="money">10000</span>
+        </div>
+
+        <div class="painel">
+            🎯 Aposta: R$
+            <span id="valorAposta">10</span>
+        </div>
+
+    </div>
+
+    <div class="botoes">
+
+        <button onclick="diminuirAposta()">
+            ➖ APOSTA
+        </button>
+
+        <button class="girar" onclick="girar()">
+            🎰 GIRAR
+        </button>
+
+        <button onclick="aumentarAposta()">
+            ➕ APOSTA
+        </button>
+
+        <button class="bonus" onclick="comprarBonus()">
+            🔥 COMPRAR BÔNUS
+        </button>
+
+    </div>
+
+    <div class="slot" id="slot"></div>
+
+    <div id="resultado"></div>
+
+    <div class="tabela">
+
+        <h2>💎 Valores dos Símbolos</h2>
+
+        <div>🍒 = x1</div>
+        <div>🍉 = x2</div>
+        <div>🍍 = x3</div>
+        <div>🥝 = x5</div>
+        <div>🍇 = x8</div>
+        <div>🍊 = x12</div>
+
+        <br>
+
+        <h2>🏆 Multiplicadores</h2>
+
+        <div>8 símbolos = x2</div>
+        <div>9 símbolos = x4</div>
+        <div>10 símbolos = x6</div>
+        <div>12 símbolos = x10</div>
+        <div>15 símbolos = x20</div>
+        <div>20 símbolos = JACKPOT x100</div>
+
+        <br>
+
+        <h2>🔥 BONUS</h2>
+
+        <div>10 Giros Grátis</div>
+        <div>Pagamentos x1.5</div>
+        <div>Custo = 100x aposta</div>
+
+    </div>
+
+    <footer>
+        ✨ Cassino Demo em HTML/CSS/JavaScript
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
